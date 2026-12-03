@@ -12,7 +12,7 @@ Blizzard's UI source is at C:\dev\wow-ui-source. Search it to verify any API, ev
 killed you (a compact toast by default, or the full window), and every death is saved per character,
 grouped into runs, for looking back over a key or a raid night. No libraries.
 
-- **Interface**: `120100, 120105`. **CurseForge**: project `1713974`. **GitHub**: SquizzCheeze/Squizzcap.
+- **Interface**: `120107, 16001`. **CurseForge**: project `1713974`. **GitHub**: SquizzCheeze/Squizzcap.
 - **SavedVariables**: `SquizzcapDB` (per character: settings AND saved runs) and `SquizzcapAccountDB`
   (account-wide: only the welcome window's `lastSeenVersion`).
 - **Slash**: `/squizzcap` or `/scr`.
